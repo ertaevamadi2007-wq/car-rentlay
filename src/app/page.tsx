@@ -25,7 +25,7 @@ const cars: Car[] = [
     fuel: "Бензин",
     badge: "Танымал",
     image:
-      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=85",
+      image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800",
   },
   {
     id: 2,
@@ -36,7 +36,7 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Бензин",
     image:
-      "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=85",
+      image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
   },
   {
     id: 3,
@@ -47,8 +47,8 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Бензин",
     badge: "Үнемді таңдау",
-    image:
-      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1200&q=85",
+    image:image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800",
+     
   },
   {
     id: 4,
@@ -59,7 +59,7 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Бензин",
     image:
-      "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1200&q=85",
+      image: "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=800",
   },
   {
     id: 5,
@@ -70,9 +70,12 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Бензин",
     image:
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85",
-  },
-  {
+      image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800",
+  }
+  
+      {
+  
+  
     id: 6,
     name: "Range Rover Sport",
     type: "Жол талғамайтын",
@@ -81,8 +84,8 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Дизель",
     image:
-      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=85",
-  },
+      image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800",
+      }
 ];
 
 const money = (amount: number) => `${amount.toLocaleString("kk-KZ")} ₸`;
