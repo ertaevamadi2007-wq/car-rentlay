@@ -55,7 +55,7 @@ const cars: Car[] = [
     seats: 5,
     transmission: "Автомат",
     fuel: "Бензин",
-    image: "https://one1end.com/web/product/extra/big/202502/c41ef24393998c696df2caf1205eab76.png",
+    image: image: "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=800",
   },
   {
     id: 5,
@@ -65,7 +65,7 @@ const cars: Car[] = [
     seats: 2,
     transmission: "Автомат",
     fuel: "Бензин",
-    image: "https://images.autotrader.com/hn/c/7db6a8730b5c4b0cae2d5444d72b4936.jpg",
+    image: image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800",
   },
   {
     id: 6,
