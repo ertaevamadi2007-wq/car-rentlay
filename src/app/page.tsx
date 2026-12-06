@@ -24,7 +24,6 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Бензин",
     badge: "Танымал",
-    image:
       image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800",
   },
   {
