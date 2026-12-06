@@ -24,7 +24,7 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Бензин",
     badge: "Танымал",
-      image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800",
+    image: "https://www.cataloge.eu/media/mercedes-benz/62/cs/mercedes-benz-e-w213-2016.jpg",
   },
   {
     id: 2,
@@ -34,8 +34,7 @@ const cars: Car[] = [
     seats: 5,
     transmission: "Автомат",
     fuel: "Бензин",
-    image:
-      image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
+    image: "https://editorial.pxcrush.net/carsales/general/editorial/BMW-5-Series-7214-mlwg.jpg?height=682&width=1024",
   },
   {
     id: 3,
@@ -46,8 +45,7 @@ const cars: Car[] = [
     transmission: "Автомат",
     fuel: "Бензин",
     badge: "Үнемді таңдау",
-    image:image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800",
-     
+    image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800",
   },
   {
     id: 4,
@@ -57,8 +55,7 @@ const cars: Car[] = [
     seats: 5,
     transmission: "Автомат",
     fuel: "Бензин",
-    image:
-      image: "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=800",
+    image: "https://one1end.com/web/product/extra/big/202502/c41ef24393998c696df2caf1205eab76.png",
   },
   {
     id: 5,
@@ -68,13 +65,9 @@ const cars: Car[] = [
     seats: 2,
     transmission: "Автомат",
     fuel: "Бензин",
-    image:
-      image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800",
-  }
-  
-      {
-  
-  
+    image: "https://images.autotrader.com/hn/c/7db6a8730b5c4b0cae2d5444d72b4936.jpg",
+  },
+  {
     id: 6,
     name: "Range Rover Sport",
     type: "Жол талғамайтын",
@@ -82,10 +75,11 @@ const cars: Car[] = [
     seats: 5,
     transmission: "Автомат",
     fuel: "Дизель",
-    image:
-      image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800",
-      }
+    image: "https://cdn.motor1.com/images/mgl/pE9bW/s3/land-rover-range-rover-sport.jpg",
+  },
 ];
+
+
 
 const money = (amount: number) => `${amount.toLocaleString("kk-KZ")} ₸`;
 
